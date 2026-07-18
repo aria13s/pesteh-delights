@@ -4,17 +4,18 @@ const { createClient } = require('@libsql/client');
 const path = require('path');
 const fs = require('fs');
 
-// By default, if no TURSO_DATABASE_URL is provided, we fall back to a local SQLite file
-// This is incredibly useful for local development while preparing for deployment!
-const isLocal = !process.env.TURSO_DATABASE_URL;
+// On Render, we want to use process.env directly without dotenv interference.
+// For local dev, create a .env file in the /server directory with your Turso credentials.
+// The TURSO_DATABASE_URL and TURSO_AUTH_TOKEN are read directly from the OS environment:
+const isLocal = !process.env.TURSO_DATABASE_URL && require('fs').existsSync(require('path').join(__dirname, '.env'));
 
 if (isLocal) {
-  const dataDir = path.join(__dirname, 'data');
-  if (!fs.existsSync(dataDir)) fs.mkdirSync(dataDir, { recursive: true });
+  require('dotenv').config({ path: require('path').join(__dirname, '.env') });
 }
 
+// Fall back to local SQLite file if no remote URL is provided.
 const db = createClient({
-  url: process.env.TURSO_DATABASE_URL || `file:${path.join(__dirname, 'data', 'pesteh.db')}`,
+  url: process.env.TURSO_DATABASE_URL || `file:${require('path').join(__dirname, 'data', 'pesteh.db')}`,
   authToken: process.env.TURSO_AUTH_TOKEN,
 });
 
