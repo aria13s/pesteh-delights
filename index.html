@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Pesteh Delights by Leila — Authentic Persian sweets and pastries handcrafted with saffron, pistachios, and rosewater. Order your Iranian delights today." />
+  <meta name="theme-color" content="#1a0a02" />
+  <title>Pesteh Delights by Leila | Authentic Persian Sweets</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Animated Background Orbs -->
+  <div class="bg-orbs" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="orb orb-4"></div>
+  </div>
+
+  <!-- Floating Particles -->
+  <div class="particles" aria-hidden="true" id="particles"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" aria-label="Pesteh Delights by Leila home">
+        <span class="logo-icon">🌿</span>
+        <div class="logo-text">
+          <span class="logo-name">Pesteh Delights</span>
+          <span class="logo-sub">by Leila</span>
+        </div>
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="#about" class="nav-link">Our Story</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta" id="nav-order-btn">Order Now</a>
+      <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true" role="dialog" aria-label="Mobile navigation">
+    <a href="#about" class="mobile-link">Our Story</a>
+    <a href="#menu" class="mobile-link">Menu</a>
+    <a href="#gallery" class="mobile-link">Gallery</a>
+    <a href="#contact" class="mobile-link">Contact</a>
+    <a href="#contact" class="mobile-cta">Order Now</a>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home" aria-label="Hero">
+      <div class="hero-image-wrap">
+        <img src="images/hero.jpg" alt="Assortment of Persian sweets including baklava, pistachio nougat, and rose-adorned pastries on marble" class="hero-img" fetchpriority="high" />
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="hero-content">
+        <div class="hero-badge animate-fade-up">
+          <span>✦</span> Handcrafted with Love <span>✦</span>
+        </div>
+        <h1 class="hero-title animate-fade-up delay-1">
+          Authentic Persian<br />
+          <em>Sweets & Delights</em>
+        </h1>
+        <p class="hero-subtitle animate-fade-up delay-2">
+          Crafted with saffron, pistachios & rosewater — flavors from the heart of Iran, delivered to your door.
+        </p>
+        <div class="hero-actions animate-fade-up delay-3">
+          <a href="#menu" class="btn-primary" id="hero-explore-btn">Explore Our Sweets</a>
+          <a href="tel:+19164774347" class="btn-ghost" id="hero-call-btn">📞 Call to Order</a>
+        </div>
+        <div class="hero-stats animate-fade-up delay-4">
+          <div class="stat">
+            <span class="stat-num">75+</span>
+            <span class="stat-label">Posts & Creations</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">567</span>
+            <span class="stat-label">Happy Followers</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">100%</span>
+            <span class="stat-label">Authentic Recipes</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-scroll" aria-label="Scroll down">
+        <div class="scroll-indicator">
+          <span class="scroll-text">Scroll</span>
+          <div class="scroll-dot"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about" aria-label="About Leila">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-visual">
+            <div class="about-img-wrap">
+              <img src="images/assorted_sweets.jpg" alt="Assorted authentic Persian sweets including sholeh zard, gaz nougat, and nan-e nokhodchi cookies" loading="lazy" />
+              <div class="about-img-accent"></div>
+            </div>
+            <div class="about-card glass-card animate-slide-right">
+              <div class="card-icon">🏅</div>
+              <div>
+                <strong>Family Recipes</strong>
+                <p>Passed down through generations</p>
+              </div>
+            </div>
+          </div>
+          <div class="about-content">
+            <span class="section-eyebrow">Our Story</span>
+            <h2 class="section-title">A Taste of Iran, <em>Made with Heart</em></h2>
+            <p class="about-text">
+              Pesteh — meaning <strong>pistachio</strong> in Farsi — is the essence of everything Leila creates. Each sweet carries the warmth of Persian tradition: the golden hue of saffron, the delicate fragrance of rosewater, and the rich crunch of pistachios.
+            </p>
+            <p class="about-text">
+              Born from a passion for authentic Iranian confectionery, Pesteh Delights brings centuries-old recipes into your home. Every piece is handcrafted with love and the finest ingredients, honoring the flavors of Iran.
+            </p>
+            <div class="about-features">
+              <div class="feature-item">
+                <div class="feature-icon">🌿</div>
+                <div>
+                  <strong>All Natural</strong>
+                  <p>No artificial flavors or preservatives</p>
+                </div>
+              </div>
+              <div class="feature-item">
+                <div class="feature-icon">🌸</div>
+                <div>
+                  <strong>Rosewater Infused</strong>
+                  <p>Traditional Persian fragrance</p>
+                </div>
+              </div>
+              <div class="feature-item">
+                <div class="feature-icon">✨</div>
+                <div>
+                  <strong>Gold Saffron</strong>
+                  <p>The finest Iranian saffron</p>
+                </div>
+              </div>
+              <div class="feature-item">
+                <div class="feature-icon">🎁</div>
+                <div>
+                  <strong>Custom Orders</strong>
+                  <p>Perfect for celebrations & gifts</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu" aria-label="Our menu">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Our Creations</span>
+          <h2 class="section-title">Persian Sweets <em>Menu</em></h2>
+          <p class="section-desc">Each creation is a journey to the heart of Persian culinary tradition</p>
+        </div>
+        <div class="menu-grid">
+          <article class="menu-card glass-card" id="menu-baklava">
+            <div class="menu-img-wrap">
+              <img src="images/baklava.jpg" alt="Persian pistachio baklava with rose petals and saffron" loading="lazy" />
+              <div class="menu-badge">Bestseller</div>
+            </div>
+            <div class="menu-info">
+              <div class="menu-header">
+                <h3>Pistachio Baklava</h3>
+                <span class="menu-tag">Shirini</span>
+              </div>
+              <p>Layers of crispy phyllo pastry filled with crushed pistachios, drenched in rose water and honey syrup.</p>
+              <div class="menu-footer">
+                <div class="menu-icons">
+                  <span title="Pistachio">🌿</span>
+                  <span title="Rose water">🌸</span>
+                  <span title="Honey">🍯</span>
+                </div>
+                <a href="#contact" class="menu-order-btn" aria-label="Order Pistachio Baklava">Order →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card glass-card" id="menu-cake">
+            <div class="menu-img-wrap">
+              <img src="images/pistachio_cake.jpg" alt="Persian pistachio and saffron layer cake" loading="lazy" />
+              <div class="menu-badge">Signature</div>
+            </div>
+            <div class="menu-info">
+              <div class="menu-header">
+                <h3>Saffron Pistachio Cake</h3>
+                <span class="menu-tag">Keyk</span>
+              </div>
+              <p>A stunning layered cake infused with golden saffron, topped with pistachio crumble and silver leaf.</p>
+              <div class="menu-footer">
+                <div class="menu-icons">
+                  <span title="Saffron">✨</span>
+                  <span title="Pistachio">🌿</span>
+                  <span title="Silver leaf">🥇</span>
+                </div>
+                <a href="#contact" class="menu-order-btn" aria-label="Order Saffron Pistachio Cake">Order →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card glass-card" id="menu-assorted">
+            <div class="menu-img-wrap">
+              <img src="images/assorted_sweets.jpg" alt="Assorted Persian sweets box" loading="lazy" />
+            </div>
+            <div class="menu-info">
+              <div class="menu-header">
+                <h3>Assorted Persian Box</h3>
+                <span class="menu-tag">Shirini Mix</span>
+              </div>
+              <p>Gaz nougat, nan-e nokhodchi cookies, sholeh zard, and date confections — a celebration in a box.</p>
+              <div class="menu-footer">
+                <div class="menu-icons">
+                  <span title="Gaz nougat">🍬</span>
+                  <span title="Cookies">🍪</span>
+                  <span title="Dates">🌴</span>
+                </div>
+                <a href="#contact" class="menu-order-btn" aria-label="Order Assorted Persian Box">Order →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Ingredients Showcase -->
+        <div class="ingredients">
+          <h3 class="ingredients-title">Our Sacred Ingredients</h3>
+          <div class="ingredients-row">
+            <div class="ingredient-chip glass-card">
+              <span class="ing-icon">🌿</span>
+              <span>Persian Pistachio</span>
+            </div>
+            <div class="ingredient-chip glass-card">
+              <span class="ing-icon">✨</span>
+              <span>Iranian Saffron</span>
+            </div>
+            <div class="ingredient-chip glass-card">
+              <span class="ing-icon">🌸</span>
+              <span>Rose Water</span>
+            </div>
+            <div class="ingredient-chip glass-card">
+              <span class="ing-icon">🍯</span>
+              <span>Pure Honey</span>
+            </div>
+            <div class="ingredient-chip glass-card">
+              <span class="ing-icon">🌰</span>
+              <span>Cardamom</span>
+            </div>
+            <div class="ingredient-chip glass-card">
+              <span class="ing-icon">🌾</span>
+              <span>Rosewater Syrup</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery" aria-label="Photo gallery">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Gallery</span>
+          <h2 class="section-title">Crafted with <em>Passion</em></h2>
+        </div>
+      </div>
+      <div class="gallery-mosaic">
+        <div class="gallery-item gallery-item-large" tabindex="0" aria-label="Persian pistachio sweets hero shot">
+          <img src="images/hero.jpg" alt="Assorted Persian sweets on dark marble with saffron threads and rose petals" loading="lazy" />
+          <div class="gallery-overlay">
+            <span>Persian Sweets Collection</span>
+          </div>
+        </div>
+        <div class="gallery-item" tabindex="0" aria-label="Pistachio baklava">
+          <img src="images/baklava.jpg" alt="Pistachio baklava on slate plate with rose petals" loading="lazy" />
+          <div class="gallery-overlay">
+            <span>Pistachio Baklava</span>
+          </div>
+        </div>
+        <div class="gallery-item" tabindex="0" aria-label="Saffron pistachio cake">
+          <img src="images/pistachio_cake.jpg" alt="Persian saffron pistachio cake slice" loading="lazy" />
+          <div class="gallery-overlay">
+            <span>Saffron Pistachio Cake</span>
+          </div>
+        </div>
+        <div class="gallery-item gallery-item-wide" tabindex="0" aria-label="Assorted Persian sweets">
+          <img src="images/assorted_sweets.jpg" alt="Full spread of traditional Persian sweet confections" loading="lazy" />
+          <div class="gallery-overlay">
+            <span>Assorted Persian Delights</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials / Instagram CTA -->
+    <section class="instagram-cta" aria-label="Follow on Instagram">
+      <div class="container">
+        <div class="insta-content glass-card">
+          <div class="insta-badge">
+            <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+            </svg>
+            <span>@pesteh_delights_by_leila</span>
+          </div>
+          <h2 class="insta-title">Follow Our Sweet Journey</h2>
+          <p class="insta-desc">See our latest Persian sweets creations, behind-the-scenes moments, and festive specials on Instagram.</p>
+          <div class="insta-stats">
+            <div class="insta-stat">
+              <strong>567</strong><span>Followers</span>
+            </div>
+            <div class="insta-stat">
+              <strong>75+</strong><span>Posts</span>
+            </div>
+            <div class="insta-stat">
+              <strong>107</strong><span>Following</span>
+            </div>
+          </div>
+          <a href="https://www.instagram.com/pesteh_delights_by_leila/" target="_blank" rel="noopener noreferrer" class="btn-instagram" id="instagram-follow-btn">
+            Follow on Instagram
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact" aria-label="Contact and order">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Get in Touch</span>
+          <h2 class="section-title">Place Your <em>Order</em></h2>
+          <p class="section-desc">Leila personally handles every order to ensure your sweets are perfect</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <div class="contact-card glass-card" id="contact-phone">
+              <div class="contact-icon">📞</div>
+              <div class="contact-detail">
+                <strong>Call or WhatsApp</strong>
+                <a href="tel:+19164774347">+1 (916) 477-4347</a>
+              </div>
+            </div>
+            <div class="contact-card glass-card" id="contact-instagram">
+              <div class="contact-icon">📸</div>
+              <div class="contact-detail">
+                <strong>Instagram DM</strong>
+                <a href="https://www.instagram.com/pesteh_delights_by_leila/" target="_blank" rel="noopener noreferrer">@pesteh_delights_by_leila</a>
+              </div>
+            </div>
+            <div class="contact-card glass-card" id="contact-location">
+              <div class="contact-icon">📍</div>
+              <div class="contact-detail">
+                <strong>Location</strong>
+                <span>Sacramento, California</span>
+              </div>
+            </div>
+            <div class="contact-card glass-card" id="contact-custom">
+              <div class="contact-icon">🎁</div>
+              <div class="contact-detail">
+                <strong>Custom Orders</strong>
+                <span>Weddings, Nowruz, Celebrations</span>
+              </div>
+            </div>
+          </div>
+          <form class="contact-form glass-card" id="orderForm" novalidate aria-label="Order inquiry form">
+            <h3 class="form-title">Send an Inquiry</h3>
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="e.g. Sara Ahmadi" autocomplete="name" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone / WhatsApp</label>
+              <input type="tel" id="phone" name="phone" placeholder="+1 (916) 000-0000" autocomplete="tel" />
+            </div>
+            <div class="form-group">
+              <label for="sweet">What would you like?</label>
+              <select id="sweet" name="sweet">
+                <option value="">— Choose a sweet —</option>
+                <option value="baklava">Pistachio Baklava</option>
+                <option value="cake">Saffron Pistachio Cake</option>
+                <option value="assorted">Assorted Persian Box</option>
+                <option value="custom">Custom Order</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message / Special Requests</label>
+              <textarea id="message" name="message" rows="4" placeholder="e.g. I'd like to order baklava for 20 people for a Nowruz celebration..."></textarea>
+            </div>
+            <button type="submit" class="btn-submit" id="submit-order-btn">
+              <span>Send Order Inquiry</span>
+              <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </button>
+            <p class="form-note">
+              ✦ Leila will respond within 24 hours via WhatsApp or Instagram DM.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-glow" aria-hidden="true"></div>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span>🌿</span>
+            <div>
+              <span class="footer-name">Pesteh Delights</span>
+              <span class="footer-by">by Leila</span>
+            </div>
+          </div>
+          <p class="footer-tagline">
+            شیرینی های اصیل ایران و کرمان<br />
+            <em>Authentic Iranian Sweets & Delights</em>
+          </p>
+        </div>
+        <div class="footer-links">
+          <h4>Explore</h4>
+          <a href="#about">Our Story</a>
+          <a href="#menu">Menu</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#contact">Order</a>
+        </div>
+        <div class="footer-contact-info">
+          <h4>Contact</h4>
+          <a href="tel:+19164774347">+1 (916) 477-4347</a>
+          <a href="https://www.instagram.com/pesteh_delights_by_leila/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <span>Sacramento, CA</span>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 Pesteh Delights by Leila. All rights reserved.</p>
+        <p>Handcrafted with <span aria-label="love">❤️</span> &amp; Persian tradition</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

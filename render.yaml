@@ -1,0 +1,28 @@
+services:
+  - type: web
+    name: pesteh-delights-api
+    env: node
+    plan: free
+    region: oregon
+    rootDir: server
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 3001
+      - key: ADMIN_USERNAME
+        value: leila
+      - key: ADMIN_PASSWORD
+        generateValue: true
+      - key: JWT_SECRET
+        generateValue: true
+      - key: TURSO_DATABASE_URL
+        sync: false
+      - key: TURSO_AUTH_TOKEN
+        sync: false
+      - key: EMAIL_SERVICE
+        value: ethereal
+      - key: NOTIFY_EMAIL
+        value: leila@pestehdelights.com
